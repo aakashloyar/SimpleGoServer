@@ -1,0 +1,3 @@
+log.Fatal(err) -> from log package
+//used to print the error and exit 
+//diff with printf is that will continue running without exiting
